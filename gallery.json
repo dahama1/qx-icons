@@ -5,6 +5,22 @@
     {
       "name": "Apple智能",
       "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/apple-ai.png"
+    },
+    {
+      "name": "策略流量查询",
+      "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/policy-traffic.png"
+    },
+    {
+      "name": "网络入口与出口",
+      "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/network-in-out.png"
+    },
+    {
+      "name": "流媒体解锁查询",
+      "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/streaming-unlock.png"
+    },
+    {
+      "name": "节点纯净度详情",
+      "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/node-purity.png"
     }
   ]
 }
