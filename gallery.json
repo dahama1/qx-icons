@@ -1,0 +1,10 @@
+{
+  "name": "我的圈 X 图标库",
+  "description": "自用策略组图标",
+  "icons": [
+    {
+      "name": "Apple智能",
+      "url": "https://raw.githubusercontent.com/dahama1/qx-icons/main/apple-ai.png"
+    }
+  ]
+}
